@@ -1,0 +1,3 @@
+My idea is to have planets orbiting over time. For example an "Earth-like" planet will orbit its sun within a solar system, depending on distance from the sun it may complete one orbit (one Earth year) in 60 real world minutes (for example). From this moons could also orbit planets. Stations could also orbit moons/planets.
+
+When building on planets in a tactical defense position, in an hours time the planet may have orbited to a near useless position therefore adding to players tactical thinking of which planets to spend time capturing.
